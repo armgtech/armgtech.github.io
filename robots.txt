@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://armgtech.github.io/hush/sitemap.xml
